@@ -116,12 +116,14 @@ msgstr "Regles d'impressió"
 
 msgctxt "model:ir.message,text:invalid_ip_address"
 msgid "Invalid IP Address or Network \"%(ip)s\" on rule \"%(rule)s\""
-msgstr ""
+msgstr "L'adreça IP o la xarxa \"%(ip)s\" de la regla \"%(rule)s\" no és vàlida."
 
 msgctxt "model:ir.message,text:no_printer"
 msgid ""
 "Could not send report to print server as there's no printer configured."
 msgstr ""
+"No s'ha pogut enviar l'informe al servidor d'impressió perquè no hi ha cap "
+"impressora configurada."
 
 msgctxt "model:ir.model.button,string:printer_test_button"
 msgid "Print Test Page"
@@ -250,3 +252,27 @@ msgstr "Acció"
 msgctxt "view:printer.rule:"
 msgid "Matching"
 msgstr "Paràmetres de coincidència"
+
+msgctxt "model:ir.message,text:msg_error_printer"
+msgid ""
+"Error printer:\n"
+"%(error)s"
+msgstr ""
+"Error de la impressora:\n"
+"%(error)s"
+
+msgctxt "model:printer,string:"
+msgid "Printer"
+msgstr "Impressora"
+
+msgctxt "model:printer.rule,string:"
+msgid "Printer Rule"
+msgstr "Regla d'impressió"
+
+msgctxt "model:printer.rule.state,string:"
+msgid "Printer Rule State"
+msgstr "Regla - Estat"
+
+msgctxt "model:printer.state,string:"
+msgid "Printer State"
+msgstr "Estat de la impressora"
